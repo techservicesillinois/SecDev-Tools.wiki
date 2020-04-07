@@ -1,3 +1,30 @@
 # Install Android Studio
 * Directions are found at https://developer.android.com/studio
 * On Windows, accept the defaults 
+
+# Use the Emulator to Test an APK
+1. Start New Project
+2. Empty new project with no steps, and accept the default everything
+3. Go to Settings and search for "AVD" to help ensure it shows up in the proper menus
+    1. Select it
+    2. Accept the changes
+4. Go To Tools --> AVD Manager
+5. Create Virtual Device
+6. Phone type as Pixel 2
+7. Choose Pie API (or another if desired)
+    1. Accept all the things 
+    2. Download it before proceeding
+    3. Downloading and installing may take some time
+    4. Click Finish
+8. Verify Config (Can rename to something meaningful like "name01")
+9. Finish the setup
+10. Now it is available!
+11. Push the Play Button in the Virtual Device Description if it is not already running
+12. Open the phone
+13. Drag and Drop the APK onto the phone
+    1. Will install to the phone
+    2. Windows Save location will be similar to "C:\Users\user\.android\avd\name01.avd"
+14. Open the Application just installed 
+    1. Left Click "Home" and "Swipe Up" to find it
+    2. Click the Application
+    3. Can add to home screen by dragging it there
