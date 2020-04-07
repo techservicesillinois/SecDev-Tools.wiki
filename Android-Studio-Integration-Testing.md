@@ -1,3 +1,8 @@
+# Table of Contents
+- [Install Android Studio](#install-android-studio)
+- [Android Studio Phone Emulator](#android-studio-phone-emulator)
+- [Integration Testing](#integration-testing)
+
 # Install Android Studio
 
 * Directions are found at https://developer.android.com/studio
@@ -6,6 +11,7 @@
 # Android Studio Phone Emulator
 
 ## Setup Android Studio to Use the Emulator to Test an APK
+
 1. Start New Project
 2. Empty new project with no steps, and accept the default everything
 3. Go to Settings and search for "AVD" to help ensure it shows up in the proper menus
@@ -26,6 +32,7 @@
 12. Open the phone
 
 ## Test an APK using the Emulator
+
 1. Procure the APK with which to test
 2. Start the Emulator Phone created above
 3. Drag and Drop the APK onto the phone
