@@ -36,7 +36,7 @@
     2. Click the Application
     3. Can add to home screen by dragging it there
 
-# Automation Testing
+# Integration Testing
 
 ## monkeyrunner
 * Android Studio "monkeyrunner" could be good for this type of task
