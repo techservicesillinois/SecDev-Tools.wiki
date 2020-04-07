@@ -12,6 +12,8 @@
 * Directions are found at https://developer.android.com/studio
 * On Windows, accept the defaults 
 
+> [Table of Contents](#table-of-contents)
+
 # Android Studio Phone Emulator
 
 ## Setup Emulator
@@ -35,6 +37,8 @@
 11. Push the Play Button in the Virtual Device Description if it is not already running
 12. Open the phone
 
+> [Table of Contents](#table-of-contents)
+
 ## Test an APK
 
 1. Procure the APK with which to test
@@ -47,13 +51,19 @@
     2. Click the Application
     3. Can add to home screen by dragging it there
 
+> [Table of Contents](#table-of-contents)
+
 # Integration Testing
 
 ## monkeyrunner
 * Android Studio "monkeyrunner" could be good for this type of task
 * https://developer.android.com/studio/test/monkeyrunner/index.html
 
+> [Table of Contents](#table-of-contents)
+
 ## Robot Framework
 * Robot Framework could also be useful for this type of task
 * https://robotframework.org/
 * Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
+
+> [Table of Contents](#table-of-contents)
