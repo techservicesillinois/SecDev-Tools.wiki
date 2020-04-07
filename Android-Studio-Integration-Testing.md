@@ -1,7 +1,11 @@
 # Table of Contents
-- [Install Android Studio](#install-android-studio)
-- [Android Studio Phone Emulator](#android-studio-phone-emulator)
-- [Integration Testing](#integration-testing)
+* [Install Android Studio](#install-android-studio)
+* [Android Studio Phone Emulator](#android-studio-phone-emulator)
+    * [Setup Emulator](#setup-emulator)
+    * [Test an APK](#test-an-apk)
+* [Integration Testing](#integration-testing)
+    * [monkeyrunner](#monkeyrunner)
+    * [Robot Framework](#robot-framework)
 
 # Install Android Studio
 
@@ -10,7 +14,7 @@
 
 # Android Studio Phone Emulator
 
-## Setup Android Studio to Use the Emulator to Test an APK
+## Setup Emulator
 
 1. Start New Project
 2. Empty new project with no steps, and accept the default everything
@@ -31,7 +35,7 @@
 11. Push the Play Button in the Virtual Device Description if it is not already running
 12. Open the phone
 
-## Test an APK using the Emulator
+## Test an APK
 
 1. Procure the APK with which to test
 2. Start the Emulator Phone created above
