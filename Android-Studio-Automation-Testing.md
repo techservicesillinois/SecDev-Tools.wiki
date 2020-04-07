@@ -2,7 +2,9 @@
 * Directions are found at https://developer.android.com/studio
 * On Windows, accept the defaults 
 
-# Use the Emulator to Test an APK
+# Android Studio Phone Emulator
+
+## Setup Android Studio to Use the Emulator to Test an APK
 1. Start New Project
 2. Empty new project with no steps, and accept the default everything
 3. Go to Settings and search for "AVD" to help ensure it shows up in the proper menus
@@ -10,7 +12,7 @@
     2. Accept the changes
 4. Go To Tools --> AVD Manager
 5. Create Virtual Device
-6. Phone type as Pixel 2
+6. Phone type as Pixel 2 (or another if desired)
 7. Choose Pie API (or another if desired)
     1. Accept all the things 
     2. Download it before proceeding
@@ -21,10 +23,14 @@
 10. Now it is available!
 11. Push the Play Button in the Virtual Device Description if it is not already running
 12. Open the phone
-13. Drag and Drop the APK onto the phone
+
+## Test an APK using the Emulator
+1. Procure the APK with which to test
+2. Start the Emulator Phone created above
+3. Drag and Drop the APK onto the phone
     1. Will install to the phone
     2. Windows Save location will be similar to "C:\Users\user\.android\avd\name01.avd"
-14. Open the Application just installed 
+4. Open the Application just installed 
     1. Left Click "Home" and "Swipe Up" to find it
     2. Click the Application
     3. Can add to home screen by dragging it there
