@@ -18,6 +18,8 @@
 
 ## Setup Emulator
 
+If the AVD Manager is already present in the Tools Menu, this section is not necessary. 
+
 1. Start New Project
 2. Empty new project with no steps, and accept the default everything
 3. Go to Settings and search for "AVD" to help ensure it shows up in the proper menus
@@ -42,7 +44,7 @@
 ## Test an APK
 
 1. Procure the APK with which to test
-2. Start the Emulator Phone created above
+2. Start the Emulator Phone (directions to create are provided above within [Setup Emulator](#setup-emulator))
 3. Drag and Drop the APK onto the phone
     1. Will install to the phone
     2. Windows Save location will be similar to "C:\Users\user\.android\avd\name01.avd"
