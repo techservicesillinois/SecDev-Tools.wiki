@@ -1,4 +1,5 @@
 # Table of Contents
+
 * [Install Android Studio](#install-android-studio)
 * [Android Studio Phone Emulator](#android-studio-phone-emulator)
     * [Setup Emulator](#setup-emulator)
@@ -58,12 +59,14 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 # Integration Testing
 
 ## monkeyrunner
+
 * Android Studio "monkeyrunner" could be good for this type of task
 * https://developer.android.com/studio/test/monkeyrunner/index.html
 
 > [Table of Contents](#table-of-contents)
 
 ## Robot Framework
+
 * Robot Framework could also be useful for this type of task
 * https://robotframework.org/
 * Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
