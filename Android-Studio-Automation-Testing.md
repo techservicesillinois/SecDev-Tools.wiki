@@ -1,4 +1,5 @@
 # Install Android Studio
+
 * Directions are found at https://developer.android.com/studio
 * On Windows, accept the defaults 
 
@@ -34,3 +35,14 @@
     1. Left Click "Home" and "Swipe Up" to find it
     2. Click the Application
     3. Can add to home screen by dragging it there
+
+# Automation Testing
+
+## monkeyrunner
+* Android Studio "monkeyrunner" could be good for this type of task
+* https://developer.android.com/studio/test/monkeyrunner/index.html
+
+## Robot Framework
+* Robot Framework could also be useful for this type of task
+* https://robotframework.org/
+* Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
