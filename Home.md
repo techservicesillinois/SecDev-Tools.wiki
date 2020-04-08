@@ -1,4 +1,4 @@
 Welcome to the SecDev-Tools wiki!
 
-- [Android Studio Integration Testing](/Android-Studio-Integration-Testing.md)
-- [Deployment Diagrams](Diagrams/Deployment.md)
+- [Android Studio Integration Testing](/techservicesillinois/SecDev-Tools/wiki/Android-Studio-Integration-Testing)
+- [Deployment Diagrams](/techservicesillinois/SecDev-Tools/wiki/Diagrams/Deployment)
