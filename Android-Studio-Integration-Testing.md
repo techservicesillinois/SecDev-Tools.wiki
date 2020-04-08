@@ -6,6 +6,8 @@
     * [Test an APK](#test-an-apk)
 * [Integration Testing](#integration-testing)
     * [monkeyrunner](#monkeyrunner)
+        * [About monkeyrunner](#about-monkeyrunner)
+        * [monkeyrunner Installation](#monkeyrunner-installation)
     * [Robot Framework](#robot-framework)
 
 # Install Android Studio
@@ -60,8 +62,27 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ## monkeyrunner
 
+### About monkeyrunner
+
 * Android Studio "monkeyrunner" could be good for this type of task
 * https://developer.android.com/studio/test/monkeyrunner/index.html
+* May need to install monkeyrunner if this path does not exist: "C:\Users\username\AppData\Local\Android\Sdk\tools"
+* This link was very useful for the Installation: https://stackoverflow.com/questions/60542645/cannot-find-monkeyrunner-file-after-installing-android-sdk-and-downloading-com
+
+> [Table of Contents](#table-of-contents)
+
+### monkeyrunner Installation
+
+1. Go to Tools --> SDK Manager
+2. In Android SDK, select the SDK Tools tab
+3. Uncheck "Hide Obsolete Packages"
+4. Check the "Android SDK Tools (Obsolete)" option
+    - Note: Can do general updates here
+    - Note: Can select other items if they are useful
+5. Click Apply once selections are complete
+6. Accept All the Things to proceed if prompted
+7. Click Finish to complete the installation process
+8. monkeyrunner.bat should now be present "C:\Users\username\AppData\Local\Android\Sdk\tools\bin"
 
 > [Table of Contents](#table-of-contents)
 
