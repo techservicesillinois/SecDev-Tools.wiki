@@ -145,31 +145,31 @@ We need to be able to be both agile and methodical in our responses to threats a
         <bounds x="24" y="306" width="120" height="55"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="1ecc2563-5562-4809-aa78-a27a2ecd2db4" targetConnections="b743221b-af09-43b5-a901-05b302805fbf" archimateElement="5d0cb007-5378-4a1b-abaf-903d33a54bdf">
-        <bounds x="360" y="396" width="120" height="55"/>
+        <bounds x="360" y="360" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="56e949f3-dc6e-4d03-a85c-44c0cd7e09b5" source="1ecc2563-5562-4809-aa78-a27a2ecd2db4" target="637a4564-af86-40d4-ae1c-75d49b9d6ba7" archimateRelationship="aea1294d-9d0b-4de2-8426-67ffe6ef5de0"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="dcf66fc1-4f07-4128-9bbe-f8bcaaef27d9" targetConnections="49ca93c9-3023-41f2-b689-8ed1a0da050d" archimateElement="9cf6e341-4669-4f44-8bc6-09efdff0e1f3">
-        <bounds x="516" y="396" width="120" height="55"/>
+        <bounds x="492" y="360" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="68b72b0f-2058-4316-a70d-5549120daf90" source="dcf66fc1-4f07-4128-9bbe-f8bcaaef27d9" target="637a4564-af86-40d4-ae1c-75d49b9d6ba7" archimateRelationship="e31f30e4-5228-4b47-8bce-da5f4ed798f3"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="637a4564-af86-40d4-ae1c-75d49b9d6ba7" targetConnections="56e949f3-dc6e-4d03-a85c-44c0cd7e09b5 68b72b0f-2058-4316-a70d-5549120daf90 60d7636d-e1a9-421a-9b4e-a4b558a31141" archimateElement="9dbf990d-66db-4296-925a-995815c7a09c">
-        <bounds x="360" y="544" width="120" height="55"/>
+        <bounds x="360" y="432" width="120" height="55"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="4c78d407-3043-420c-8ba9-e00abf9a2cdc" targetConnections="501a9982-ca9f-441a-8ffd-bcbc983e44b0 0b105944-dafb-4be2-b93e-b852ff644e56" archimateElement="c050d06f-cf64-47c9-b43d-83abe4246822">
-        <bounds x="191" y="396" width="120" height="55"/>
+        <bounds x="228" y="360" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="60d7636d-e1a9-421a-9b4e-a4b558a31141" source="4c78d407-3043-420c-8ba9-e00abf9a2cdc" target="637a4564-af86-40d4-ae1c-75d49b9d6ba7" archimateRelationship="c0f84cbe-2b0d-49a8-8c9f-88965ebe7645"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="192783e1-a62d-4789-acb2-c7efc22930db" archimateElement="3025308b-0bf5-4473-bcb4-da4820aa3d06">
-        <bounds x="192" y="168" width="120" height="55"/>
+        <bounds x="228" y="216" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="501a9982-ca9f-441a-8ffd-bcbc983e44b0" source="192783e1-a62d-4789-acb2-c7efc22930db" target="4c78d407-3043-420c-8ba9-e00abf9a2cdc" archimateRelationship="841925aa-491c-4101-a085-d8f478a7d1e1"/>
         <sourceConnection xsi:type="archimate:Connection" id="737e9eab-6e4b-468e-99db-4de0e6afa008" source="192783e1-a62d-4789-acb2-c7efc22930db" target="9e6403bd-4ad0-4dc3-a789-01a4130f042c" archimateRelationship="be4172bc-b33d-4ff9-b7ea-e96b3704c766"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="b1067531-bdd4-4c0d-ac85-ca8b5597b2fb" archimateElement="53c861b8-e8fb-42d7-ba82-fbb0affc83b7">
-        <bounds x="360" y="168" width="120" height="55"/>
+        <bounds x="360" y="216" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="7b0ec6f4-296c-4047-b207-043dbd7272a2" source="b1067531-bdd4-4c0d-ac85-ca8b5597b2fb" target="9e6403bd-4ad0-4dc3-a789-01a4130f042c" archimateRelationship="2bafe044-4c0a-43f4-bf9d-3fee34b28b40"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="3dccc99b-5198-4982-87a6-17104f52445b" archimateElement="722cfa4a-3ba8-4f26-9dc7-55b43dce79fe">
-        <bounds x="528" y="168" width="120" height="55"/>
+        <bounds x="492" y="216" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="75d079f4-b707-45c4-942a-c46800c1625c" source="3dccc99b-5198-4982-87a6-17104f52445b" target="9e6403bd-4ad0-4dc3-a789-01a4130f042c" archimateRelationship="78de2639-ccb7-4a70-846a-fa64675a0b37"/>
       </child>
       <child xsi:type="archimate:DiagramObject" id="9e6403bd-4ad0-4dc3-a789-01a4130f042c" targetConnections="75d079f4-b707-45c4-942a-c46800c1625c 7b0ec6f4-296c-4047-b207-043dbd7272a2 737e9eab-6e4b-468e-99db-4de0e6afa008" archimateElement="1e24477c-30bd-4067-8542-1cdb002e54eb">
