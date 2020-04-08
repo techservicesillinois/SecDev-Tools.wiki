@@ -82,7 +82,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 5. Click Apply once selections are complete
 6. Accept All the Things to proceed if prompted
 7. Click Finish to complete the installation process
-8. monkeyrunner.bat should now be present "C:\Users\username\AppData\Local\Android\Sdk\tools\bin"
+8. monkeyrunner.bat should now be present at "C:\Users\username\AppData\Local\Android\Sdk\tools\bin"
 
 > [Table of Contents](#table-of-contents)
 
