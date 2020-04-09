@@ -69,6 +69,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 * May need to install monkeyrunner if this path does not exist: "C:\Users\username\AppData\Local\Android\Sdk\tools"
 * This link was very useful for the Installation: https://stackoverflow.com/questions/60542645/cannot-find-monkeyrunner-file-after-installing-android-sdk-and-downloading-com
 * This link may provide some additional setup assistance: https://medium.com/@soonsantos/guide-to-run-monkeyrunner-e9363f36bca4
+* This link presents a basic tutorial: https://chanakaudaya.wordpress.com/2012/03/31/android-testing-with-monkeyrunner-a-monkeyrunner-tutorial/
 
 > [Table of Contents](#table-of-contents)
 
