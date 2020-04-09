@@ -29,7 +29,7 @@
   </folder>
   <folder name="Application" id="7bf2ee92-4455-46f9-8b2a-7d61e09d0043" type="application">
     <element xsi:type="archimate:ApplicationEvent" name="git push" id="886d7143-c3c8-4766-8272-2498650659f6"/>
-    <element xsi:type="archimate:ApplicationEvent" name="git merge to master branch" id="8e9d53bb-c33f-49c0-b850-85bce16c2583"/>
+    <element xsi:type="archimate:ApplicationEvent" name="GitHub Pull Request merged" id="8e9d53bb-c33f-49c0-b850-85bce16c2583"/>
     <element xsi:type="archimate:ApplicationComponent" name="CI/CD Pipeline" id="04e76676-c730-4764-b665-0b5a0b6219d9"/>
     <element xsi:type="archimate:ApplicationEvent" name="git commit" id="700aa534-66cd-47af-9ad0-fed768118461"/>
   </folder>
