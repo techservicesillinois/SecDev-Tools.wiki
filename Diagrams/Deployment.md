@@ -28,7 +28,8 @@ Why?
 - Expect delays due to the `pull request` mechanism. My teams usually average about 6 minutes. I suggest the team commits to next-day business day response times at latest. The nature of `git` tends to mean that you don't usually actually need to stop working when waiting on a pull request response. We can discuss that further during training.
 - After submitting a `pull request`, please use the SecDevOps Microsoft Teams channel to announce it for review. Are we getting a chat bot? You bet. Please do the announcement manually in the meantime.
 - Please make yourself available in the chat room for a few minutes to discuss your `pull request`.
-
-
+- Our **CI/CD** pipeline will be setup to automatically deliver merged code to Stelvio in some fashion. Rollbacks will typically be done through the same **CI/CD** pipeline, but should also still be possible to accomplish with `git`.
+- ***WARNING:*** Once the CI/CD pipeline is fully enabled, if you make changes directly on Stelvio, you will likely lose your work. There will be plenty or warning, but please plan to work with SecDev to setup a local development environment for yourself. (It takes four commands to setup and two commands to refresh, and is maturing daily.)
+- **Cybersecurity Incident Responders** will, for now, continue to log into Stelvio to run the scripts. Future generations of this technology will bring this functionality into other convenient places like Splunk. We're still in early exploration on that.
 
 Note: Diagrams were created in [Archi - Open Format](https://www.archimatetool.com/download/). See `SecOps.archimate` file for diagram source. Image was done via Snipping tool.
