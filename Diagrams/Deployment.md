@@ -5,7 +5,7 @@
 
 ### Why?
 
-![SecOps Agile Threat Response Diagram](/techservicesillinois/SecDev-Tools/wiki/Diagrams/SecOpsDeploy_Why.png)
+![SecOps Agile Threat Response Diagram](/techservicesillinois/SecDev-Tools/wiki/Diagrams/SecOpsDeploy_Why.PNG)
 
 Why?
   - Supporting **Agile Cybersecurity Automation** is our goal. The knowledge and talent on this Cybersecurity team merits a platform that can keep pace.
