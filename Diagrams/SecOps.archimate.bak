@@ -4,7 +4,7 @@
     <element xsi:type="archimate:Capability" name="Blue / Green Releases" id="5d0cb007-5378-4a1b-abaf-903d33a54bdf"/>
     <element xsi:type="archimate:Capability" name="Zero Downtime Rollback" id="9cf6e341-4669-4f44-8bc6-09efdff0e1f3"/>
     <element xsi:type="archimate:Capability" name="Rapid Turn-Around Code Review" id="c050d06f-cf64-47c9-b43d-83abe4246822"/>
-    <element xsi:type="archimate:Capability" name="Reliable Low Effort Deployment" id="1e24477c-30bd-4067-8542-1cdb002e54eb"/>
+    <element xsi:type="archimate:Capability" name="Deploy Fast with Confidence" id="1e24477c-30bd-4067-8542-1cdb002e54eb"/>
     <element xsi:type="archimate:Capability" name="Serverless" id="6e29504f-a34d-4108-a38f-9044cc695ff0"/>
     <element xsi:type="archimate:Capability" name="Secure Server Deployment Playbooks" id="675d6487-1206-48ba-b297-7b008dbf00f3"/>
     <element xsi:type="archimate:CourseOfAction" name="Code Review" id="0d1a74b5-c481-408b-95b0-c8d362d094b6"/>

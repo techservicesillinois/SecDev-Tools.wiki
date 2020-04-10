@@ -63,7 +63,7 @@ We need to be able to be both agile and methodical in our responses to threats a
     <element xsi:type="archimate:Goal" name="Correctly Implemented AuthN" id="2bcd3ff2-1644-4ac3-8c23-9ebef7643fe3"/>
     <element xsi:type="archimate:Goal" name="Correctly Implemented AuthZ" id="abb60912-b912-4048-a22e-442f4766f6a8"/>
     <element xsi:type="archimate:Goal" name="OWASP Trained Developers" id="45c90e88-dd93-493c-9b21-5210123236be"/>
-    <element xsi:type="archimate:Outcome" name="Agile Automated Cybersecurity Incident Response" id="fb89ffca-f5bc-492a-b5f0-f7b1546035fd"/>
+    <element xsi:type="archimate:Outcome" name="Agile Cybersecurity Automation" id="fb89ffca-f5bc-492a-b5f0-f7b1546035fd"/>
     <element xsi:type="archimate:Principle" name="Roll Back Any Change" id="0ae4eed4-8849-4b76-874c-d45b62c2ce26"/>
     <element xsi:type="archimate:Outcome" name="Develop Scripts Anywhere" id="660a22fd-6822-4f94-81f6-c8643f3a5e08"/>
     <element xsi:type="archimate:Goal" name="Redo or Undo any Change" id="c23a6060-eedb-497b-8aa8-9c9378d8ecac"/>
