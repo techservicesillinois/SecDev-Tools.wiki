@@ -10,6 +10,7 @@
     <element xsi:type="archimate:CourseOfAction" name="Code Review" id="0d1a74b5-c481-408b-95b0-c8d362d094b6"/>
     <element xsi:type="archimate:Capability" name="Infrastructure as Code" id="5010321d-aa27-43d2-903d-d66f7d1480fe"/>
     <element xsi:type="archimate:Capability" name="Easily Create Development Environments" id="d73218d5-82c2-4a35-8f76-21108d43b913"/>
+    <element xsi:type="archimate:CourseOfAction" name="Splunk records sent as JSON POST" id="9a5ccc3a-689c-4a13-a54e-78f356ecdca8"/>
   </folder>
   <folder name="Business" id="9dfca4ac-ad0c-4adc-a8a4-5e7f84009ede" type="business">
     <element xsi:type="archimate:Contract" name="GitHub Enterprise" id="3025308b-0bf5-4473-bcb4-da4820aa3d06"/>
@@ -31,17 +32,40 @@
     <element xsi:type="archimate:Product" name="Docker" id="de54f9cb-e9ab-4641-ada1-0040a506b60d"/>
     <element xsi:type="archimate:BusinessObject" name="Git" id="e1aea227-a3eb-45a6-a064-fcb024e06a9e"/>
     <element xsi:type="archimate:Product" name="Drone CI/CD" id="8d1f3ef6-ada4-4a06-ba2a-ecfb490c7ab4"/>
+    <element xsi:type="archimate:Product" name="Splunk" id="5cdf5545-f13c-47f1-bcd9-bac41febc513"/>
   </folder>
   <folder name="Application" id="7bf2ee92-4455-46f9-8b2a-7d61e09d0043" type="application">
     <element xsi:type="archimate:ApplicationEvent" name="git push" id="886d7143-c3c8-4766-8272-2498650659f6"/>
     <element xsi:type="archimate:ApplicationEvent" name="GitHub Pull Request merged" id="8e9d53bb-c33f-49c0-b850-85bce16c2583"/>
     <element xsi:type="archimate:ApplicationComponent" name="CI/CD Pipeline" id="04e76676-c730-4764-b665-0b5a0b6219d9"/>
     <element xsi:type="archimate:ApplicationEvent" name="git commit" id="700aa534-66cd-47af-9ad0-fed768118461"/>
+    <element xsi:type="archimate:ApplicationInteraction" name="Splunk records sent via JSON POST" id="6092b2f6-d02f-4f3e-ae6a-173621c449d6"/>
+    <element xsi:type="archimate:DataObject" name="JSON encoded Splunk records" id="e8025c70-6090-4716-902d-d9c2695f5208"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Password Scramble API" id="6639846d-eb0c-4d2b-b421-988baa0f773f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Notify Admin API" id="bfd2eddb-684b-4a18-b7e7-ca89ac771016"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Populate TeamDynamix Ticket API" id="5fe51fbe-62ac-41a7-9e75-d3fbb801b066"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Blacklist Monitor Process" id="d43cfd17-a8c4-420e-9302-3b7ad1a6da90"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Clearpass API" id="0a68b987-6a43-4e01-a1f7-383cab7f308f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Copyright Notification API" id="cb6a29a1-f5a1-4922-bec2-a9f79d87cd06"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Copyright Data Collection Process" id="ec4b565d-f80e-41cc-9f85-becba77a4015"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Domain Block API" id="3c78e1cf-6d07-4d21-80e1-b43d81c1a29a"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Dorkomatic Intake Process" id="b5184bba-44bb-4e2b-9b05-be74be0c59eb"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Find MAC/IP API" id="6f26732d-4e8a-4a65-a7ed-0e8f78d49364"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Get Campus Location API" id="74fc566a-1682-4390-821d-9ccd2d71f6ec"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Guard Duty Intake Process" id="5e362a99-d2b3-46c2-9d25-e80b13f860fc"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Find MAC/IP API (copy)" id="cd44a196-7de4-4d25-a93d-7dc25916953f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Get Active Directory Info API" id="cc2e5d49-4cf8-4b6a-a410-a151ddfa3ea9"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Malware Notify API" id="8ffd1e2a-0444-4375-bff6-1de29fb9c9ae"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Populate Tickets - Active Directory" id="c860a944-7df9-4046-b6f6-af63a415d94b"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Populate Tickets - Network Info" id="e5cc3e82-da13-401c-bf65-473643eb2f6a"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Populate Tickets - Machine Fields" id="4bc9d600-c44a-4c4b-9e87-07d4bb87d0ae"/>
+    <element xsi:type="archimate:ApplicationComponent" name="Populate Tickets - From Incoming Email" id="c2d4a01f-1d04-43c4-880c-b2d93f16a9bc"/>
   </folder>
   <folder name="Technology &amp; Physical" id="ec09a4c2-3162-44e6-96ae-38a22472c9f9" type="technology">
     <element xsi:type="archimate:Node" name="Stelvio" id="ef918695-7781-4784-9662-7fecf6b64d48"/>
     <element xsi:type="archimate:TechnologyInterface" name="SSH Terminal" id="a427a797-5543-43a4-a1c4-4cd886b0d4ac"/>
     <element xsi:type="archimate:Device" name="Docker Dev Environment" id="3e25022e-4cb4-4f70-95b2-8b386673d2a2"/>
+    <element xsi:type="archimate:TechnologyInteraction" name="query" id="4fd8b626-3f89-4408-80bb-57d153c518d6"/>
   </folder>
   <folder name="Motivation" id="bdc8d208-dbc9-418d-bc90-38e4db389203" type="motivation">
     <element xsi:type="archimate:Goal" name="Blue / Green Releases of Incident Playbooks" id="063c9186-c9e7-4248-ade2-e5fcacfda773">
@@ -63,7 +87,7 @@ We need to be able to be both agile and methodical in our responses to threats a
     <element xsi:type="archimate:Goal" name="Correctly Implemented AuthN" id="2bcd3ff2-1644-4ac3-8c23-9ebef7643fe3"/>
     <element xsi:type="archimate:Goal" name="Correctly Implemented AuthZ" id="abb60912-b912-4048-a22e-442f4766f6a8"/>
     <element xsi:type="archimate:Goal" name="OWASP Trained Developers" id="45c90e88-dd93-493c-9b21-5210123236be"/>
-    <element xsi:type="archimate:Outcome" name="Agile Automated Cybersecurity Incident Response" id="fb89ffca-f5bc-492a-b5f0-f7b1546035fd"/>
+    <element xsi:type="archimate:Outcome" name="Agile Cybersecurity Automation" id="fb89ffca-f5bc-492a-b5f0-f7b1546035fd"/>
     <element xsi:type="archimate:Principle" name="Roll Back Any Change" id="0ae4eed4-8849-4b76-874c-d45b62c2ce26"/>
     <element xsi:type="archimate:Outcome" name="Develop Scripts Anywhere" id="660a22fd-6822-4f94-81f6-c8643f3a5e08"/>
     <element xsi:type="archimate:Goal" name="Redo or Undo any Change" id="c23a6060-eedb-497b-8aa8-9c9378d8ecac"/>
@@ -406,6 +430,74 @@ We need to be able to be both agile and methodical in our responses to threats a
       <child xsi:type="archimate:DiagramObject" id="3385d1eb-e8ac-45e7-a557-9c9af2982aae" targetConnections="c08d8e2f-53ae-400f-bd89-a5a35f31aec5" archimateElement="8d1f3ef6-ada4-4a06-ba2a-ecfb490c7ab4">
         <bounds x="384" y="204" width="120" height="55"/>
         <sourceConnection xsi:type="archimate:Connection" id="ea3e57f2-79d5-4aef-a90b-82d1c57f698d" source="3385d1eb-e8ac-45e7-a557-9c9af2982aae" target="d3ad53be-341d-4d61-94e1-3fd0460832c0" archimateRelationship="f7b3d2c7-370a-43ce-90f5-84ed7cbc7736"/>
+      </child>
+    </element>
+    <element xsi:type="archimate:ArchimateDiagramModel" name="Microservices View" id="95f5ebe3-83a6-4347-abf3-4cbc467cb751">
+      <child xsi:type="archimate:DiagramObject" id="43e0134b-2d9d-4371-9f68-c81e1edb1a7e" archimateElement="5cdf5545-f13c-47f1-bcd9-bac41febc513">
+        <bounds x="828" y="228" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="7690ac53-6055-4477-9fee-fe11c1ec0dea" archimateElement="4fd8b626-3f89-4408-80bb-57d153c518d6">
+        <bounds x="768" y="168" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="834742ac-5c3f-4490-9aa2-d1d30aedf730" archimateElement="9a5ccc3a-689c-4a13-a54e-78f356ecdca8">
+        <bounds x="852" y="348" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="182f2be2-5339-4eb9-a10e-4c07bda785cd" archimateElement="6092b2f6-d02f-4f3e-ae6a-173621c449d6">
+        <bounds x="817" y="461" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="4686175b-b7cf-41c6-9953-5a13c3b60a40" archimateElement="e8025c70-6090-4716-902d-d9c2695f5208">
+        <bounds x="960" y="144" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="5a033a4e-3ed9-4ba4-973e-95f577e8e09d" archimateElement="6639846d-eb0c-4d2b-b421-988baa0f773f">
+        <bounds x="1032" y="420" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="0a7dffd0-0b92-4bd7-b33e-73e070f51f44" archimateElement="bfd2eddb-684b-4a18-b7e7-ca89ac771016">
+        <bounds x="1032" y="348" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="134236d4-da1f-4200-b1e3-0916f5853483" archimateElement="5fe51fbe-62ac-41a7-9e75-d3fbb801b066">
+        <bounds x="1032" y="492" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="04ddda7e-751f-4e4b-85a3-41c27fea1113" archimateElement="d43cfd17-a8c4-420e-9302-3b7ad1a6da90">
+        <bounds x="672" y="312" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="52343e95-cf6e-467f-8a95-6667a5cc4ec8" archimateElement="0a68b987-6a43-4e01-a1f7-383cab7f308f">
+        <bounds x="1032" y="564" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="2a901589-e1b9-4d2c-be06-e237fe5ee85a" archimateElement="cb6a29a1-f5a1-4922-bec2-a9f79d87cd06">
+        <bounds x="800" y="629" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="785ab093-fa3d-4db7-94a2-5dcfd2eba74c" archimateElement="ec4b565d-f80e-41cc-9f85-becba77a4015">
+        <bounds x="688" y="440" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="a7ab0154-6214-4d1d-88ca-7be58a82bec5" archimateElement="3c78e1cf-6d07-4d21-80e1-b43d81c1a29a">
+        <bounds x="800" y="564" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="e737a452-946d-41d4-9d8b-7cd5d90bf6fa" archimateElement="b5184bba-44bb-4e2b-9b05-be74be0c59eb">
+        <bounds x="569" y="386" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="3ab5e601-5dba-4962-ad42-9bcf5d2ba170" archimateElement="6f26732d-4e8a-4a65-a7ed-0e8f78d49364">
+        <bounds x="660" y="564" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="19df5ed7-eb4f-47a1-863a-e99737be3924" archimateElement="74fc566a-1682-4390-821d-9ccd2d71f6ec">
+        <bounds x="660" y="629" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="34c169c2-8232-44f5-93cf-465deec59446" archimateElement="5e362a99-d2b3-46c2-9d25-e80b13f860fc">
+        <bounds x="576" y="222" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="8c6d84e8-d626-4f83-9568-bcb073bd1f43" archimateElement="8ffd1e2a-0444-4375-bff6-1de29fb9c9ae">
+        <bounds x="1032" y="282" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="64ab6dea-c1b8-4654-8956-ec2f7804e2a5" archimateElement="c860a944-7df9-4046-b6f6-af63a415d94b">
+        <bounds x="576" y="156" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="4a52d497-a5a5-4f21-80a3-29e4937596a5" archimateElement="e5cc3e82-da13-401c-bf65-473643eb2f6a">
+        <bounds x="576" y="96" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="e10429f7-87f6-4791-83c1-61dc2470a23f" archimateElement="4bc9d600-c44a-4c4b-9e87-07d4bb87d0ae">
+        <bounds x="576" y="36" width="120" height="55"/>
+      </child>
+      <child xsi:type="archimate:DiagramObject" id="376c6ce1-390f-4291-9a85-9fb176dbefd5" archimateElement="c2d4a01f-1d04-43c4-880c-b2d93f16a9bc">
+        <bounds x="709" y="36" width="120" height="55"/>
       </child>
     </element>
   </folder>
