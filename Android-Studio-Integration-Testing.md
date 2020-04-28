@@ -83,7 +83,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 * This installation uses Python and Pip
 * pip install robotframework
-* pip install --upgrade robotframework-appiumlibrary
+* pip install robotframework-appiumlibrary
 
 > [Table of Contents](#table-of-contents)
 
