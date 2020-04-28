@@ -68,6 +68,13 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 * Robot Framework could also be useful for this type of task
 * https://robotframework.org/
+* Libraries are crucial for this task: https://robotframework.org/#libraries
+* For Android, we are looking at the AppiumLibrary: https://github.com/serhatbolsu/robotframework-appiumlibrary
+    * This should be usable with UI Automator
+        * UI Automator: https://developer.android.com/training/testing/ui-automator
+        * Old was merged to AppiumLibrary: https://pypi.org/project/robotframework-extendedappiumlibrary/
+        * Appium: http://appium.io/docs/en/about-appium/getting-started/?lang=en
+    * Detailed Information: http://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html
 * Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
 
 > [Table of Contents](#table-of-contents)
