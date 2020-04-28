@@ -5,10 +5,12 @@
     * [Setup Emulator](#setup-emulator)
     * [Test an APK](#test-an-apk)
 * [Integration Testing](#integration-testing)
+    * [Robot Framework](#robot-framework)
+        * [About Robot Framework](#about-robot-framework)
+        * [Robot Framework Installation](#robot-framework-installation)
     * [monkeyrunner](#monkeyrunner)
         * [About monkeyrunner](#about-monkeyrunner)
         * [monkeyrunner Installation](#monkeyrunner-installation)
-    * [Robot Framework](#robot-framework)
 
 # Install Android Studio
 
@@ -60,6 +62,21 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 # Integration Testing
 
+## Robot Framework
+
+### About Robot Framework
+
+* Robot Framework could also be useful for this type of task
+* https://robotframework.org/
+* Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
+
+> [Table of Contents](#table-of-contents)
+
+### Robot Framework Installation
+
+> [Table of Contents](#table-of-contents)
+
+
 ## monkeyrunner
 
 ### About monkeyrunner
@@ -92,10 +109,4 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 > [Table of Contents](#table-of-contents)
 
-## Robot Framework
 
-* Robot Framework could also be useful for this type of task
-* https://robotframework.org/
-* Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
-
-> [Table of Contents](#table-of-contents)
