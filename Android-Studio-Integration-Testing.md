@@ -101,7 +101,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ## monkeyrunner
 
-Note: We are no longer pursuing this as an option
+_Note_: We are no longer pursuing this as an option
 
 ### About monkeyrunner
 
