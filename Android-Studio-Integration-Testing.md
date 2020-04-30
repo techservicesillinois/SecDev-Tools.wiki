@@ -89,7 +89,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
     * See http://appium.io/docs/en/about-appium/getting-started/ for details
     * Appium: npm install -g appium
     * Set these Environment Variables:
-        * ANDROID_HOME: C:\Users\mpitcel2\AppData\Local\Android\Sdk
+        * ANDROID_HOME: C:\Users\username\AppData\Local\Android\Sdk
         * JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201\bin
         * PATH: ADD %JAVA_HOME%\bin
     * Appium Doctor: npm install -g appium-doctor
