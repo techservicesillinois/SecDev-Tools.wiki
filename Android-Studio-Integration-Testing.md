@@ -81,9 +81,21 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ### Robot Framework Installation
 
-* This installation uses Python and Pip
-* pip install robotframework
-* pip install robotframework-appiumlibrary
+* Install Python with pip: https://www.python.org/downloads/windows/
+* Install Robot Framework: pip install robotframework
+* Install Robot Framework Appium Library: pip install robotframework-appiumlibrary
+* Install Node.js if necessary: https://nodejs.org/en/
+* Install Appium Command Line Tools: 
+    * See http://appium.io/docs/en/about-appium/getting-started/ for details
+    * Appium: npm install -g appium
+    * Set these Environment Variables:
+        * ANDROID_HOME: C:\Users\mpitcel2\AppData\Local\Android\Sdk
+        * JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201\bin
+        * PATH: ADD %JAVA_HOME%\bin
+    * Appium Doctor: npm install -g appium-doctor
+* Verify Appium setup for Android usage: appium-doctor --android
+* Install Appium Desktop: https://github.com/appium/appium-desktop
+* Information about UIAutomator with Appium: http://appium.io/docs/en/drivers/android-uiautomator2/index.html#the-uiautomator2-driver-for-android
 
 > [Table of Contents](#table-of-contents)
 
@@ -91,7 +103,8 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ### About monkeyrunner
 
-* _Note_: We are no longer pursuing this as an option
+ _Note_: We are no longer pursuing this as an option
+
 * Android Studio "monkeyrunner" could be good for this type of task
 * https://developer.android.com/studio/test/monkeyrunner/index.html
 * May need to install monkeyrunner if this path does not exist: "C:\Users\username\AppData\Local\Android\Sdk\tools"
