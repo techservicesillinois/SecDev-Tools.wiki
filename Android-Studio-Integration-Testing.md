@@ -101,9 +101,9 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ## monkeyrunner
 
-### About monkeyrunner
+Note: We are no longer pursuing this as an option
 
- _Note_: We are no longer pursuing this as an option
+### About monkeyrunner
 
 * Android Studio "monkeyrunner" could be good for this type of task
 * https://developer.android.com/studio/test/monkeyrunner/index.html
