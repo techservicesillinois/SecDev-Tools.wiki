@@ -84,7 +84,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 * Install Python with pip: https://www.python.org/downloads/windows/
 * Install Robot Framework: pip install robotframework
 * Install Robot Framework Appium Library: pip install robotframework-appiumlibrary
-* Install Node.js if necessary: https://nodejs.org/en/
+* Install Node.js if necessary (may take a bit of time): https://nodejs.org/en/
 * Install Appium Command Line Tools: 
     * See http://appium.io/docs/en/about-appium/getting-started/ for details
     * Appium: npm install -g appium
