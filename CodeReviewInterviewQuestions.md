@@ -59,6 +59,12 @@ These questions are inspired by the [Open Web Application Security Project (OWAS
 - Are validation rules enforced for every input? 
 - How are user inputs sanitized before displaying them back to other users?
 
+### Insecure Deserialization
+
+- Is user session information serialized and shared between the server and client?
+- Are serialized data objects accepted from untrusted sources?
+- If so, how are the deserialized objects verified before being trusted?
+
 ### Using Components with Known Vulnerabilities
 
 - How are version of external components tracked?
