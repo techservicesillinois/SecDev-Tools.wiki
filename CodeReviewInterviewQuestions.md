@@ -15,7 +15,8 @@ These questions are inspired by the [Open Web Application Security Project (OWAS
 - What database connectors does the application use? 
 - Do all database connectors in use support parametrization? 
 - Do the developers know how to apply parametrization properly? 
-- Is the database connection code managed by an Object-Relation Model (ORM) or a query framework? If so, does the ORM or query framework automatically enforce parameterization?
+- Is the database connection code managed by an Object-Relation Model (ORM) or a query framework? 
+- If so, does the ORM or query framework automatically enforce parameterization?
 
 ### Broken Auth
 
