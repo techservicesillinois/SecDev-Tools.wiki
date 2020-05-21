@@ -1,11 +1,13 @@
-## Code Security Review OWASP Example Questions
+## About These Questions
 
-When a code review is requested, we typically start by discussing these questions with lead and senior software developers who contributed to the code.
+When [a code review is requested][2], we typically start by discussing these questions with lead and senior software developers who contributed to the code.
 
 These questions are inspired by the [Open Web Application Security Project (OWASP) Top Ten Web Application Security Risks][1]. The top ten risks are recalculated every few years based on combined data on actual vulnerabilities. The project is broadly accepted as an authority on cybersecurity risks in custom code.
 
 [1]: https://owasp.org/www-project-top-ten/
+[2]: https://wiki.illinois.edu/wiki/display/SecurityKnowledge/Security+Code+Review
 
+## Code Security Review OWASP Example Questions
 
 ### Injection
 
