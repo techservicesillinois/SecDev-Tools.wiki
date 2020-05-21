@@ -5,10 +5,12 @@
     * [Setup Emulator](#setup-emulator)
     * [Test an APK](#test-an-apk)
 * [Integration Testing](#integration-testing)
+    * [Robot Framework](#robot-framework)
+        * [About Robot Framework](#about-robot-framework)
+        * [Robot Framework Installation](#robot-framework-installation)
     * [monkeyrunner](#monkeyrunner)
         * [About monkeyrunner](#about-monkeyrunner)
         * [monkeyrunner Installation](#monkeyrunner-installation)
-    * [Robot Framework](#robot-framework)
 
 # Install Android Studio
 
@@ -60,7 +62,46 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 # Integration Testing
 
+## Robot Framework
+
+### About Robot Framework
+
+* Robot Framework could also be useful for this type of task
+* https://robotframework.org/
+* Libraries are crucial for this task: https://robotframework.org/#libraries
+* For Android, we are looking at the AppiumLibrary: https://github.com/serhatbolsu/robotframework-appiumlibrary
+    * This should be usable with UI Automator
+        * UI Automator: https://developer.android.com/training/testing/ui-automator
+        * Old was merged to AppiumLibrary: https://pypi.org/project/robotframework-extendedappiumlibrary/
+        * Appium: http://appium.io/docs/en/about-appium/getting-started/?lang=en
+    * Detailed Information: http://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html
+* Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
+
+> [Table of Contents](#table-of-contents)
+
+### Robot Framework Installation
+
+* Install Python with pip: https://www.python.org/downloads/windows/
+* Install Robot Framework: pip install robotframework
+* Install Robot Framework Appium Library: pip install robotframework-appiumlibrary
+* Install Node.js if necessary (may take a bit of time): https://nodejs.org/en/
+* Install Appium Command Line Tools: 
+    * See http://appium.io/docs/en/about-appium/getting-started/ for details
+    * Appium: npm install -g appium
+    * Set these Environment Variables:
+        * ANDROID_HOME: C:\Users\username\AppData\Local\Android\Sdk
+        * JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201\bin
+        * PATH: ADD %JAVA_HOME%\bin
+    * Appium Doctor: npm install -g appium-doctor
+* Verify Appium setup for Android usage: appium-doctor --android
+* Install Appium Desktop: https://github.com/appium/appium-desktop
+* Information about UIAutomator with Appium: http://appium.io/docs/en/drivers/android-uiautomator2/index.html#the-uiautomator2-driver-for-android
+
+> [Table of Contents](#table-of-contents)
+
 ## monkeyrunner
+
+_Note_: We are no longer pursuing this as an option
 
 ### About monkeyrunner
 
@@ -91,10 +132,4 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 > [Table of Contents](#table-of-contents)
 
-## Robot Framework
 
-* Robot Framework could also be useful for this type of task
-* https://robotframework.org/
-* Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
-
-> [Table of Contents](#table-of-contents)
