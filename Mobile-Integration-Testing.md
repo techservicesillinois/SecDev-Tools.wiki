@@ -76,6 +76,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
         * Appium: http://appium.io/docs/en/about-appium/getting-started/?lang=en
     * Detailed Information: http://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html
 * Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
+* This website has some nice getting started information: https://www.pentalog.com/blog/mobile-automation-with-robot-framework-and-appium
 
 > [Table of Contents](#table-of-contents)
 
