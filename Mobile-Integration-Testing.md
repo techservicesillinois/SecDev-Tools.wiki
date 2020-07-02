@@ -131,7 +131,7 @@ generic_x86_arm:/ $ dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'
 generic_x86_arm:/ $
 `
 * Use all of this info to help fill out this section in the Appium Search
-`
+```
 {
   "platformName": "Android",
   "platformVersion": "9.0",
@@ -140,7 +140,7 @@ generic_x86_arm:/ $
   "appPackage": "com.android.chrome",
   "appActivity": "com.google.android.apps.chrome.Main"
 }
-`
+```
 * Should now be able to inspect the App in the interface to acquire Xpath, etc. data for elements in the App
     * These are used to create the Robot Framework tests 
     * About Xpath: https://www.w3schools.com/xml/xpath_intro.asp
