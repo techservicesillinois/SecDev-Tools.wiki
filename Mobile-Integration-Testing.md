@@ -8,6 +8,7 @@
     * [Robot Framework](#robot-framework)
         * [About Robot Framework](#about-robot-framework)
         * [Robot Framework Installation](#robot-framework-installation)
+        * [Use Appium to Inspect APK Elements](#appium-inspector)
     * [monkeyrunner](#monkeyrunner)
         * [About monkeyrunner](#about-monkeyrunner)
         * [monkeyrunner Installation](#monkeyrunner-installation)
@@ -101,6 +102,40 @@ _Note_: Install these items as Administrator to avoid future issues
 * Verify Appium setup for Android usage: appium-doctor --android
 * Install Appium Desktop: https://github.com/appium/appium-desktop
 * Information about UIAutomator with Appium: http://appium.io/docs/en/drivers/android-uiautomator2/index.html#the-uiautomator2-driver-for-android
+
+> [Table of Contents](#table-of-contents)
+
+### Use Appium to Inspect APK Elements
+* Start Emulated Device and ensure that Developer Settings are Turned On
+* Verify Devices:
+`
+C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb devices
+List of devices attached
+device-name   device
+`
+* Start Appium Desktop and Start a Server with all the Defaults
+* Need to get the App info to inspect the App: 
+    * Open the App you want on the Emulated phone (This example uses Chrome)
+    * On CMD (see https://www.toolsqa.com/mobile-automation/appium/how-to-find-apppackage-and-appactivity-for-apk-file/ for details): 
+`
+C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb shell
+generic_x86_arm:/ $ dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'                                           <
+  mCurrentFocus=Window{abc123 u0 com.android.chrome/com.google.android.apps.chrome.Main}
+  mFocusedApp=AppWindowToken{def456 token=Token{ghi789 ActivityRecord{jkl012 u0 com.android.chrome/com.google.android.apps.chrome.Main t16}}}
+generic_x86_arm:/ $
+`
+* Use all of this info to help fill out this section in the Appium Search
+{
+  "platformName": "Android",
+  "platformVersion": "9.0",
+  "deviceName": "device-name",
+  "automationName": "UiAutomator2",
+  "appPackage": "com.android.chrome",
+  "appActivity": "com.google.android.apps.chrome.Main"
+}
+* Should now be able to inspect the App in the interface to acquire Xpath, etc. data for elements in the App
+    * These are used to create the Robot Framework tests 
+    * About Xpath: https://www.w3schools.com/xml/xpath_intro.asp
 
 > [Table of Contents](#table-of-contents)
 
