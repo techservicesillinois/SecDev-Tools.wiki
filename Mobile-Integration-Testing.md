@@ -108,28 +108,23 @@ _Note_: Install these items as Administrator to avoid future issues
 ### Use Appium to Inspect APK Elements
 * Start Emulated Device and ensure that Developer Settings are Turned On
 * Verify Devices:
-`
+```
 C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb devices
-
 List of devices attached
-
 device-name   device
-`
+```
 * Start Appium Desktop and Start a Server with all the Defaults
 * Need to get the App info to inspect the App: 
     * Open the App you want on the Emulated phone (This example uses Chrome)
     * On CMD (see https://www.toolsqa.com/mobile-automation/appium/how-to-find-apppackage-and-appactivity-for-apk-file/ for details): 
-`
+```
 C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb shell
 generic_x86_arm:/ $ dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'
-
 <
-
   mCurrentFocus=Window{abc123 u0 com.android.chrome/com.google.android.apps.chrome.Main}
-
   mFocusedApp=AppWindowToken{def456 token=Token{ghi789 ActivityRecord{jkl012 u0 com.android.chrome/com.google.android.apps.chrome.Main t16}}}
 generic_x86_arm:/ $
-`
+```
 * Use all of this info to help fill out this section in the Appium Search
 ```
 {
