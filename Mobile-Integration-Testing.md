@@ -54,7 +54,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 2. Start the Emulator Phone (directions to create are provided above within [Setup Emulator](#setup-emulator))
 3. Drag and Drop the APK onto the phone
     1. Will install to the phone
-    2. Windows Save location will be similar to "C:\Users\user\.android\avd\name01.avd"
+    2. Windows Save location will be similar to `C:\Users\user\.android\avd\name01.avd`
 4. Open the Application just installed 
     1. Left Click "Home" and "Swipe Up" to find it
     2. Click the Application
@@ -89,18 +89,18 @@ _Note_: Install these items as Administrator to avoid future issues
 * Install Python with pip: https://www.python.org/downloads/windows/
 * Install Wheel: pip install wheel (see https://wheel.readthedocs.io/en/stable/installing.html)
 * Install Chocolatey: https://chocolatey.org/install
-* Install Robot Framework: pip install robotframework
-* Install Robot Framework Appium Library: pip install robotframework-appiumlibrary
+* Install Robot Framework: `pip install robotframework`
+* Install Robot Framework Appium Library: `pip install robotframework-appiumlibrary`
 * Install Node.js if necessary (may take a bit of time): https://nodejs.org/en/
 * Install Appium Command Line Tools: 
     * See http://appium.io/docs/en/about-appium/getting-started/ for details
     * Appium: npm install -g appium
     * Set these Environment Variables:
-        * ANDROID_HOME: C:\Users\username\AppData\Local\Android\Sdk
-        * JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201\bin
-        * PATH: ADD %JAVA_HOME%\bin
-    * Appium Doctor: npm install -g appium-doctor
-* Verify Appium setup for Android usage: appium-doctor --android
+        * `ANDROID_HOME: C:\Users\username\AppData\Local\Android\Sdk`
+        * `JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201\bin`
+        * `PATH: ADD %JAVA_HOME%\bin`
+    * Appium Doctor: `npm install -g appium-doctor`
+* Verify Appium setup for Android usage: `appium-doctor --android`
 * Install Appium Desktop: https://github.com/appium/appium-desktop
 * Information about UIAutomator with Appium: http://appium.io/docs/en/drivers/android-uiautomator2/index.html#the-uiautomator2-driver-for-android
 
