@@ -9,6 +9,7 @@
         * [About Robot Framework](#about-robot-framework)
         * [Robot Framework Installation](#robot-framework-installation)
         * [Use Appium to Inspect APK Elements](#use-appium-to-inspect-apk-elements)
+        * [Run a Robot File](#run-a-robot-file)
     * [monkeyrunner](#monkeyrunner)
         * [About monkeyrunner](#about-monkeyrunner)
         * [monkeyrunner Installation](#monkeyrunner-installation)
@@ -135,7 +136,7 @@ generic_x86_arm:/ $
   "appActivity": "com.android.calculator2.Calculator"
 }
 ```
-* Should now be able to inspect the App in the interface to acquire Xpath, etc. data for elements in the App
+* Should now be able to inspect the App in the interface to acquire id, Xpath, etc. data for elements in the App
     * These are used to create the Robot Framework tests 
     * About Xpath: https://www.w3schools.com/xml/xpath_intro.asp
 
@@ -143,7 +144,13 @@ generic_x86_arm:/ $
 
 ### Run a Robot File
 
-Example Robot File for the Calculator App:
+After inspecting an App, a Robot file can be created. 
+
+Robot Files are named as `filename.robot`.
+
+Robot Files are run as `robot filename.robot`.
+
+This is a sample Robot File for the Calculator App (named `testcalc.robot`):
 ```
 *** Settings ***
 Documentation  Test Cases for evaluation of a proper setup with 
@@ -180,6 +187,12 @@ Valid Use the Calculator
     Close the Application
 ```
 
+This can be run using `robot testcalc.robot`.
+In the directory where this file is present, the following files will be created:
+* `log.html`
+* `output.xml`
+* `report.html`
+ 
 > [Table of Contents](#table-of-contents)
 
 ## monkeyrunner
