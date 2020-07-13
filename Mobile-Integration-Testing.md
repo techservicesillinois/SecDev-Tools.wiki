@@ -115,14 +115,13 @@ device-name   device
 ```
 * Start Appium Desktop and Start a Server with all the Defaults
 * Need to get the App info to inspect the App: 
-    * Open the App you want on the Emulated phone (This example uses Chrome)
+    * Open the App you want on the Emulated phone (This example uses Calculator)
     * On CMD (see https://www.toolsqa.com/mobile-automation/appium/how-to-find-apppackage-and-appactivity-for-apk-file/ for details): 
 ```
 C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb shell
 generic_x86_arm:/ $ dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'
-<
-  mCurrentFocus=Window{abc123 u0 com.android.chrome/com.google.android.apps.chrome.Main}
-  mFocusedApp=AppWindowToken{def456 token=Token{ghi789 ActivityRecord{jkl012 u0 com.android.chrome/com.google.android.apps.chrome.Main t16}}}
+  mCurrentFocus=Window{abc123 u0 com.android.calculator2/com.android.calculator2.Calculator}
+  mFocusedApp=AppWindowToken{def456 token=Token{ghi789 ActivityRecord{jkl012 u0 com.android.calculator2/.Calculator t16}}}
 generic_x86_arm:/ $
 ```
 * Use all of this info to help fill out this section in the Appium Search
@@ -132,13 +131,54 @@ generic_x86_arm:/ $
   "platformVersion": "9.0",
   "deviceName": "device-name",
   "automationName": "UiAutomator2",
-  "appPackage": "com.android.chrome",
-  "appActivity": "com.google.android.apps.chrome.Main"
+  "appPackage": "com.android.calculator2",
+  "appActivity": "com.android.calculator2.Calculator"
 }
 ```
 * Should now be able to inspect the App in the interface to acquire Xpath, etc. data for elements in the App
     * These are used to create the Robot Framework tests 
     * About Xpath: https://www.w3schools.com/xml/xpath_intro.asp
+
+> [Table of Contents](#table-of-contents)
+
+### Run a Robot File
+
+Example Robot File for the Calculator App:
+```
+*** Settings ***
+Documentation  Test Cases for evaluation of a proper setup with 
+...   RobotFramework, AppiumLibrary, and Emulated Android Phone
+...   
+...   This will solve the equation 2+4 and present 6 as the answer
+
+Library     AppiumLibrary  
+
+*** Variables ***
+${LOCAL_APPIUM_SERVER}    http://localhost:1234/wd/hub
+
+*** Keywords ***
+Open the Application
+    Open Application    ${LOCAL_APPIUM_SERVER}    platformName=android    platformVersion=9.0    
+        ...    deviceName=device-name    automationName=uiautomator2
+        ...    appPackage=com.android.calculator2    appActivity=com.android.calculator2.Calculator
+Enter the Equation
+    Click Element    id=com.android.calculator2:id/digit_2
+    Click Element    id=com.android.calculator2:id/op_add
+    Click Element    id=com.android.calculator2:id/digit_4
+
+Solve the Equation
+    Click Element    id=com.android.calculator2:id/eq    
+
+Close the Application
+    Close Application 
+
+*** Test Cases ***
+Valid Use the Calculator
+    Open the Application
+    Enter the Equation
+    Solve the Equation
+    Close the Application
+```
 
 > [Table of Contents](#table-of-contents)
 
