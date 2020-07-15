@@ -87,14 +87,14 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 _Note_: Install these items as Administrator to avoid future issues
 
 * Install Python with pip: https://www.python.org/downloads/windows/
-* Install Wheel: pip install wheel (see https://wheel.readthedocs.io/en/stable/installing.html)
+* Install Wheel: `pip install wheel` (see https://wheel.readthedocs.io/en/stable/installing.html)
 * Install Chocolatey: https://chocolatey.org/install
 * Install Robot Framework: `pip install robotframework`
 * Install Robot Framework Appium Library: `pip install robotframework-appiumlibrary`
 * Install Node.js if necessary (may take a bit of time): https://nodejs.org/en/
 * Install Appium Command Line Tools: 
     * See http://appium.io/docs/en/about-appium/getting-started/ for details
-    * Appium: npm install -g appium
+    * Appium: `npm install -g appium`
     * Set these Environment Variables:
         * `ANDROID_HOME: C:\Users\username\AppData\Local\Android\Sdk`
         * `JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201\bin`
@@ -120,6 +120,7 @@ device-name   device
     * On CMD (see https://www.toolsqa.com/mobile-automation/appium/how-to-find-apppackage-and-appactivity-for-apk-file/ for details): 
 ```
 C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb shell
+generic_x86_arm:/ $ 
 generic_x86_arm:/ $ dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp'
   mCurrentFocus=Window{abc123 u0 com.android.calculator2/com.android.calculator2.Calculator}
   mFocusedApp=AppWindowToken{def456 token=Token{ghi789 ActivityRecord{jkl012 u0 com.android.calculator2/.Calculator t16}}}
