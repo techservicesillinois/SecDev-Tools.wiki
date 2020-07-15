@@ -159,6 +159,8 @@ Documentation  Test Cases for evaluation of a proper setup with
 ...   This will solve the equation 2+4 and present 6 as the answer
 ...   
 ...   Various Click styles are presented for examples
+...   
+...   A screenshot will be saved to the working directory before closing
 
 Library     AppiumLibrary  
 
@@ -194,6 +196,7 @@ Valid Open and Close the Calculator
 
 This can be run using `robot testcalc.robot`.
 In the directory where this file is present, the following files will be created:
+* `appium-screenshot-1.png` 
 * `log.html`
 * `output.xml`
 * `report.html`
