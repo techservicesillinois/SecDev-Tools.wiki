@@ -84,7 +84,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ### Robot Framework Installation
 
-**_Note_: Install these items as Administrator to avoid future issues**
+`***` **_Note_: Install these items as Administrator to avoid future issues** `***`
 
 * Install Python with pip: https://www.python.org/downloads/windows/
 * Install Wheel: `pip install wheel` (see https://wheel.readthedocs.io/en/stable/installing.html)
