@@ -54,7 +54,7 @@ These questions are inspired by the [Open Web Application Security Project (OWAS
 ### Security Misconfiguration
 
 - Where is the application hosted, and who maintains the server? 
-- Are the server admins aware of cybersecurity best pracitices for the systems they manage?
+- Are the server admins aware of cybersecurity best practices for the systems they manage?
 
 ### Cross Site Scirpting (XSS)
 
