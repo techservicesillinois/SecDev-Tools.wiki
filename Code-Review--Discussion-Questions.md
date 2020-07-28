@@ -45,10 +45,10 @@ These questions are inspired by the [Open Web Application Security Project (OWAS
 
 ### Broken Access Control
 
-- Are the authentication and authorization mechanisims properly applied to every resource?
+- Are the authentication and authorization mechanisms properly applied to every resource?
 - How is this maintained as the code changes over time?
 - Can an outside actor trick a user into triggering a sensitive action in the application? 
-- Are sensitive actions in the application reversable?
+- Are sensitive actions in the application reversible?
 - Are sensitive actions in the application logged?
 
 ### Security Misconfiguration
@@ -56,7 +56,7 @@ These questions are inspired by the [Open Web Application Security Project (OWAS
 - Where is the application hosted, and who maintains the server? 
 - Are the server admins aware of cybersecurity best practices for the systems they manage?
 
-### Cross Site Scirpting (XSS)
+### Cross Site Scripting (XSS)
 
 - What are your sources of user input to the application? 
 - Are validation rules enforced for every input? 
