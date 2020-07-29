@@ -24,7 +24,10 @@ In each case, both successes and failures should be logged. If possible, failure
 ## Log messages should typically:
 
 + Use [structured logging][2]
++ [Use clear key value pairs][4]
 + Start with a timestamp with at least millisecond precision and timezone information in [ISO 8601 format][3].
+
+[4]: https://dev.splunk.com/enterprise/docs/developapps/addsupport/logging/logginexamples/#Use-clear-key-value-pairs
 
 And include:
 + User IP address, if applicable.
