@@ -13,7 +13,7 @@
 + Provide modern API documentation with each release (Consider Swagger or PostMan)
 + Follow [vendor interactions guidelines](http://go.illinois.edu/vendorrisk).
 + Strive to focus each module, component, class and function on a single purpose. Simpler components are easier to test and less likely to have flaws that lead to vulnerabilities.
-+ Follow the team's agreed on logging guidelines. Consider starting from these [example guidelines](/Logging-Guidelines.md).
++ Follow the team's agreed on logging guidelines. Consider starting from these [example guidelines](/SecDev-Tools/wiki/Logging-Guidelines).
 
 [1]: https://keepachangelog.com/en/1.0.0/
 
