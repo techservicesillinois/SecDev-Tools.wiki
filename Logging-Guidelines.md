@@ -21,14 +21,20 @@ For example, e-mail addresses are directory (non-sensitive) information. However
 
 In each case, both successes and failures should be logged. If possible, failures should also contain a reason (e.g. "User's AD account is disabled," "Authentication failed," "User does not have permission," "User is administratively blocked," etc.)
 
-## Log messages should typically include:
+## Log messages should typically:
 
-+ Timestamp, with at least millisecond precision and timezone information. ([RFC-3339 format](https://tools.ietf.org/html/rfc3339) is preferred).
++ Use [structured logging][2]
++ Start with a timestamp with at least millisecond precision and timezone information in [ISO 8601 format][3].
+
+And include:
 + User IP address, if applicable.
 + Username, if applicable.
 + Session ID, if applicable. (Note: If knowledge of the session ID could allow access to the application, about a third of it should be censored out. e.g. if a session ID is 21 characters long, the first 7 should be replaced with asterisks).
 + Action attempted.
 + Result of action (successful, failed).
+
+[2]: https://dev.splunk.com/enterprise/docs/developapps/addsupport/logging/loggingbestpractices/#Use-developer-friendly-formats
+[3]: https://www.w3.org/TR/NOTE-datetime
 
 ## Log messages should typically not include:
 
