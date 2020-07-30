@@ -2,7 +2,16 @@
 
 This is an aspirational document. A team should not expect to adopt every practice on this list overnight.
 
-Buy-in is important. This document is meant as a starting point to discuss your development team's current and future cybersecurity practices. Please use this document as a discussion point for your team, and work to get buy-in. For that purpose, see the "Why" section below that outlines the values provided by the guidelines suggested.
+The purpose of this document is to help development teams associated with the University of Illinois fulfill their [responsibility][36] to comply with Illinois Cybersecurity standards, including [IT-7][27], [IT08][28], and [IT13][23].
+
+[27]: https://go.illinois.edu/secstd-IT07
+[28]: https://go.illinois.edu/secstd-IT08
+[23]: https://go.illinois.edu/secstd-IT13
+[36]: https://cam.illinois.edu/policies/fo-36/
+
+Use this document to guide discussion on your development team of current and future cybersecurity practices. Any standard adopted internally by the development team will be most effective if all team members understand and commit to it. To that end, teams are encouraged to use this document as a starting point to draft a more detailed specific document internal to the team, and committed to by all team members.
+
+To aid understanding and adoption, see the "Why" section below that outlines the value provided by each suggested practice.
 
 ## Development Team members will:
 
