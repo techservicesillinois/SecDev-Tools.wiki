@@ -1,9 +1,13 @@
 ## About
 
+This is an aspirational document. A team should not expect to adopt every practice on this list overnight.
+
+Buy-in is important. This document is meant as a starting point to discuss your development team's current and future cybersecurity practices. Please use this document as a discussion point for your team, and work to get buy-in. For that purpose, see the "Why" section below that outlines the values provided by the guidelines suggested.
+
 ## Development Team members will:
 
 + Maintain a [CHANGELOG file][1] with a level of detail acceptable to members of the SecDevOps team. 
-+ Annually complete cybersecurity development training covering the latest OWASP Top Ten guidelines.
++ Annually complete cybersecurity development training covering the latest [OWASP Top Ten guidelines][5].
 + Participate in on-going peer review of all new code. Before release, pull requests will be reviewed by two senior team members who have completed SANS secure development training.
 + Configure and maintain master branch protections that prevent un-reviewed commits.
 + Configure git pre-commit hooks to help deter checking secrets into public repositories.
@@ -21,7 +25,19 @@
 + Proactively communicate privacy affecting changes.
 
 [1]: https://keepachangelog.com/en/1.0.0/
+[5]: https://owasp.org/www-project-top-ten/
 
 ## Operations team members will:
 + Help automate and configure test suites and code and external scan tools, ensuring members of the SecDevOps team receive feedback from changes in a timeframe acceptable to members of the SecDevOps team. (Update this line with the agreed on expectation.)
 + Enable cloud security tooling feeding into a security dashboard shared across the SecDevOps team.
+
+## Why?
+
++ Why maintain a CHANGELOG? A CHANGELOG file facilitates coordination between diverse members of the SecDevOps team, which in turn reduces flaws that can be vulnerabilities. A CHANGELOG file is also a foundation component of a strong regression test suite.
++ Why complete [OWASP Top Ten][5] training every year? The Open Web Application Security Project is compiled from data on actual vulnerabilities and exploits, and represents a broad consensus about the most critical security risks to web applications.
++ Why participate in peer code review? [Code review is effective at preventing defects.][6] and [Code review broadens knowledge of the codebase, elevates the teams performance and accelerates feedback loops][7]. These effects, in turn, also reduce the frequency of introduction of vulnerabilities.
+
+
+
+[6]: https://rhodecode.com/blog/69/code-review-how-to-convince-a-skeptic#:~:text=Code%20Review%20Statistics%3A&text=94%25%20of%20all%20reviews%20had,defects%20were%20found%20during%20reading.
+[7]: https://www.pluralsight.com/blog/platform/introducing-code-review-and-collaboration---a-better-way-to-mana
