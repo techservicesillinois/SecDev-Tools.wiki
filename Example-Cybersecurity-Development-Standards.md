@@ -16,7 +16,7 @@ Buy-in is important. This document is meant as a starting point to discuss your 
 + When introducing a new third party vendor, follow [Illinois vendor risk guidelines][11]
 
 ## Operations team members will:
-+ Help automate and configure test suites and code and external scan tools, ensuring members of the SecDevOps team receive feedback from changes in a timeframe acceptable to members of the SecDevOps team. (Update this line with the agreed on expectation.)
++ Help automate and configure test suites and code and external scan tools, ensuring members of the SecDevOps team receive feedback from changes in a timeframe acceptable to members of the SecDevOps team. 
 + Enable cloud security tooling feeding into a security dashboard shared across the SecDevOps team.
 
 ## Why?
@@ -28,7 +28,7 @@ Buy-in is important. This document is meant as a starting point to discuss your 
 + Why provide modern API documentation? Cybersecurity flaws can be introduced by mistakes in client programs as well. Modern API documentation frameworks help prevent these mistakes.
 + Why try to focus each module on a single purpose? Simpler code is easier to test and code review, leading to fewer flaws and fewer vulnerabilities.
 + Why follow team logging guidelines? When a vulnerability is found, quality log messages are the best tool to define the scope and impact of any exploit. Great log messages can provide assurance that the team's worst case fears did not happen.
-+ Why follow [Illinois vendor risk guidelines]? Interacting with vendors can introduce risks outside the control of the development and operations teams. [This resource][11] is a first step toward managing those risks.
++ Why follow [Illinois vendor risk guidelines][11]? Interacting with vendors can introduce risks outside the control of the development and operations teams. [This resource][11] is a first step toward managing those risks.
 
 [1]: https://keepachangelog.com/en/1.0.0/
 [5]: https://owasp.org/www-project-top-ten/
