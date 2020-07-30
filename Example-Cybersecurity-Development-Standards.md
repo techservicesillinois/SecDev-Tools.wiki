@@ -36,6 +36,7 @@ Buy-in is important. This document is meant as a starting point to discuss your 
 + Why maintain a CHANGELOG? A CHANGELOG file facilitates coordination between diverse members of the SecDevOps team, which in turn reduces flaws that can be vulnerabilities. A CHANGELOG file is also a foundation component of a strong regression test suite.
 + Why complete [OWASP Top Ten][5] training every year? The Open Web Application Security Project is compiled from data on actual vulnerabilities and exploits, and represents a broad consensus about the most critical security risks to web applications.
 + Why participate in peer code review? [Code review is effective at preventing defects.][6] and [Code review broadens knowledge of the codebase, elevates the teams performance and accelerates feedback loops][7]. These effects, in turn, also reduce the frequency of introduction of vulnerabilities.
++ Why build and maintain regression suites? Striking the right balance between manual and atuomated, and unit and integrassion tests can be a challenge. Bad tests waste both time and cause confusion. One type of test you can always trust is a regression based on a previously discovered bug. In these cases we know exactly what to test because we know exactly what went wrong and why and how it was unacceptable. We can't guarantee a new software release will be free of all flaws, but we *can* guarantee it will be free of flaws we have encountered before and created tests for  .
 
 
 
