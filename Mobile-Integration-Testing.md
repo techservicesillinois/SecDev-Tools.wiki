@@ -109,6 +109,8 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ### Use Appium to Inspect APK Elements
 * Start Emulated Device and ensure that Developer Settings are Turned On
+    * This can vary by Android Version
+    * Directions for various version can be found on the Android Studio Website: https://developer.android.com/studio/debug/dev-options
 * Verify Devices:
 ```
 C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb devices
