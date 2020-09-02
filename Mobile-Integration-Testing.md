@@ -98,7 +98,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
     * Appium: `npm install -g appium`
     * Set these Environment Variables:
         * `ANDROID_HOME: C:\Users\username\AppData\Local\Android\Sdk`
-        * `JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201\bin`
+        * `JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_201`
         * `PATH: ADD %JAVA_HOME%\bin`
     * Appium Doctor: `npm install -g appium-doctor`
 * Verify Appium setup for Android usage: `appium-doctor --android`
@@ -109,6 +109,8 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 
 ### Use Appium to Inspect APK Elements
 * Start Emulated Device and ensure that Developer Settings are Turned On
+    * This can vary by Android Version
+    * Directions for various version can be found on the Android Studio Website: https://developer.android.com/studio/debug/dev-options
 * Verify Devices:
 ```
 C:\Users\username\AppData\Local\Android\Sdk\platform-tools>adb devices
