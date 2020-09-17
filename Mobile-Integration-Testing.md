@@ -76,7 +76,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
         * UI Automator: https://developer.android.com/training/testing/ui-automator
         * Old was merged to AppiumLibrary: https://pypi.org/project/robotframework-extendedappiumlibrary/
         * Appium: http://appium.io/docs/en/about-appium/getting-started/?lang=en
-    * Detailed Information: http://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html
+    * Detailed Information about Tags, etc.: http://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html
 * Can use the Gherkin Syntax: https://cucumber.io/docs/gherkin/reference/
 * This website has some nice getting started information: https://www.pentalog.com/blog/mobile-automation-with-robot-framework-and-appium
 * Useful training is available on LinkedIn Learning:
