@@ -1,5 +1,7 @@
 ## About
 
+Note: This article is being migrated to the [Technology Services Knowledge Base](https://answers.uillinois.edu/kbAdmin/document.php?group_id=180&sta=4&id=106122), but will still be linked from here for future reference.
+
 This is an aspirational document. A team should not expect to adopt every practice on this list overnight.
 
 The purpose of this document is to help development teams associated with the University of Illinois fulfill their [responsibility][36] to comply with Illinois Cybersecurity standards, including [IT-7][27], [IT08][28], and [IT13][23].
