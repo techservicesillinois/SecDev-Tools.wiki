@@ -82,6 +82,7 @@ If the AVD Manager is already present in the Tools Menu, this section is not nec
 * Useful training is available on LinkedIn Learning:
     * Robot Framework Test Automation: Level 1 ( https://www.linkedin.com/learning/robot-framework-test-automation-level-1-selenium )
     * Robot Framework Test Automation: Level 2 ( https://www.linkedin.com/learning/robot-framework-test-automation-level-2 )
+* Additional Information about testing with Forms can be located at: https://softwareengineering.stackexchange.com/questions/334618/acceptance-testing-form-fields-with-robot-framework
 
 > [Table of Contents](#table-of-contents)
 
