@@ -10,4 +10,4 @@
 
 - [Deployment](/techservicesillinois/SecDev-Tools/wiki/Deployment)
 - [Mobile Integration Testing](/techservicesillinois/SecDev-Tools/wiki/Mobile-Integration-Testing)
-- [Adding PR Reminders](https://github.com/techservicesillinois/SecDev-Tools/wiki/Adding-PR-Reminders-to-Repositories)
+- [Adding pull request Reminders to GitHub repositories](https://github.com/techservicesillinois/SecDev-Tools/wiki/Adding-PR-Reminders-to-Repositories)
