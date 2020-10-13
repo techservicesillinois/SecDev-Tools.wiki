@@ -1,3 +1,7 @@
+This article will shortly be merged into: [Cybersecurity, Logging Practices for Application Developers](https://answers.uillinois.edu/illinois/62904).
+
+Some additional information is provided below, which will be added as an update in the next version of the Technology Services KB article linked above.
+
 ## Example Logging Guidelines
 
 This is an example guideline for a software development team to start from when deciding their team internal logging standards.
