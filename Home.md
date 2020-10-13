@@ -1,6 +1,10 @@
-Welcome to the SecDev-Tools wiki!
+## Published Cybersecurity Development Job Aids
 
-- [Code Review Discussion Questions](/techservicesillinois/SecDev-Tools/wiki/Code-Review--Discussion-Questions)
+- [Cybersecurity, Code Review Discussion Questions](https://answers.uillinois.edu/illinois/106153)
+- [Cybersecurity, API Code Review Discussion Questions](https://answers.uillinois.edu/illinois/106161)
+
+## Additional Resources
+
 - [Deployment](/techservicesillinois/SecDev-Tools/wiki/Deployment)
 - [Mobile Integration Testing](/techservicesillinois/SecDev-Tools/wiki/Mobile-Integration-Testing)
 - [Adding PR Reminders](https://github.com/techservicesillinois/SecDev-Tools/wiki/Adding-PR-Reminders-to-Repositories)
