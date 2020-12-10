@@ -4,7 +4,7 @@
 ## How do I install it?
 [Create a webhook for your MS Teams team](https://docs.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/how-to/connectors-using#:~:text=In%20Microsoft%20Teams%2C%20choose%20More,the%20webhook%2C%20and%20choose%20Create.)
 
-[Create an encrypted secret for your repository](https://docs.github.com/en/actions/configuring-and-managing-workflows/creating-and-storing-encrypted-secrets#creating-encrypted-secrets-for-a-repository) named secrets.TEAMS_WEBHOOK and the value as the URL for your webhook. 
+[Create an encrypted secret for your repository](https://docs.github.com/en/actions/configuring-and-managing-workflows/creating-and-storing-encrypted-secrets#creating-encrypted-secrets-for-a-repository) named TEAMS_WEBHOOK and the value as the URL for your webhook. 
 
 Create reminders.yml as a new workflow under your repository's Actions
    ```
