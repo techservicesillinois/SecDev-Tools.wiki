@@ -1,7 +1,12 @@
 
 # Cybersecurity Operations Scripts Deployment
 
-## Next State
+## Next State 2022 - Migration away from JIRA
+
+Includes adoption of Splunk SOAR. See
+https://wiki.illinois.edu/wiki/pages/viewpage.action?spaceKey=SEC&title=Migration+away+from+JIRA
+
+## Next State 2020
 
 ### Why Change our Script Environment?
 
