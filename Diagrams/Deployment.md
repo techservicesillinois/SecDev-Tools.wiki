@@ -6,6 +6,9 @@
 Includes adoption of Splunk SOAR. See
 https://wiki.illinois.edu/wiki/pages/viewpage.action?spaceKey=SEC&title=Migration+away+from+JIRA
 
+In particular, see:
+https://wiki.illinois.edu/wiki/display/SEC/SOAR+Automation+Workflow+Diagrams
+
 ## Next State 2020
 
 ### Why Change our Script Environment?
