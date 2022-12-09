@@ -3,7 +3,7 @@
 
 + [ ] Secrets are not added to the repository.
 + [ ] Authentication is applied correctly?
-+ [ ] Authoriztaion is applied correctly?
++ [ ] Authorization is applied correctly?
 + [ ] Existing data connection security practices are maintained (i.e. database paramterization or API Oauth).
 + [ ] New data connection security is analyzed and secured (i.e. paramterization, authentication, authorization).
 + [ ] Team logging standards are followed. (i.e. [Example guidelines](/techservicesillinois/SecDev-Tools/wiki/Logging-Guidelines).
